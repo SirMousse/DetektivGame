@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKTE UML // Die Klassenmodelle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="vignette"></div>
+
+<!-- ===== INTRO / TITELSCREEN ===== -->
+<section id="intro" class="intro-screen">
+  <div class="intro-box">
+    <div class="stamp">STRENG VERTRAULICH</div>
+    <h1 class="case-title">AKTE UML</h1>
+    <h2 class="case-subtitle">Der Fall der verschwundenen Klassenmodelle</h2>
+    <p class="intro-text" id="introText"></p>
+    <button id="openCaseBtn" class="btn btn-primary">Akte öffnen</button>
+  </div>
+</section>
+
+<!-- ===== HAUPTANWENDUNG ===== -->
+<div id="app" class="app-hidden">
+
+  <header class="hud">
+    <div class="hud-left">
+      <div class="badge-icon">&#9737;</div>
+      <div>
+        <div class="hud-title">AKTE UML</div>
+        <div class="hud-sub">Ermittlungsakte: Klassenmodelle</div>
+      </div>
+    </div>
+    <div class="hud-right">
+      <div class="hud-stat">
+        <div class="hud-label">Dienstgrad</div>
+        <div class="hud-value" id="hudRank">Praktikant</div>
+      </div>
+      <div class="hud-stat">
+        <div class="hud-label">Akten gelöst</div>
+        <div class="hud-value" id="hudProgress">0 / 0</div>
+      </div>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <footer class="sig">:: AKTE UML // ERMITTLUNGSPROTOKOLL LOKAL GESPEICHERT // KEINE DATENÜBERTRAGUNG ::</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
